@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS alumnos (
+  codigo INT NOT NULL AUTO_INCREMENT,
+  nombre VARCHAR(50) NOT NULL,
+  email VARCHAR(70) NOT NULL,
+  codigocurso INT NOT NULL,
+  PRIMARY KEY (codigo),
+  UNIQUE KEY uq_alumnos_email (email)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
