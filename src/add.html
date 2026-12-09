@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alta de Alumnos</title><link rel="stylesheet" href="formulario.css"></head>
+<body><main class="contenedor">
+<h1>Alta de Alumnos</h1><p class="subtitulo">Registra los datos del nuevo alumno.</p>
+<form action="add.php" method="post">
+  <div class="campo"><label for="nombre">Ingrese nombre:</label><input id="nombre" name="nombre" maxlength="50" required></div>
+  <div class="campo"><label for="mail">Ingrese mail:</label><input id="mail" type="email" name="mail" maxlength="70" required></div>
+  <div class="campo"><label for="codigocurso">Seleccione el curso:</label>
+    <select id="codigocurso" name="codigocurso" required>
+      <option value="1">PHP</option><option value="2">ASP</option><option value="3">JSP</option>
+    </select>
+  </div>
+  <div class="botones"><button class="boton" type="submit">Registrar</button><a class="boton secundario" href="index.php">Regresar</a></div>
+</form></main></body></html>
